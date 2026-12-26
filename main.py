@@ -21,7 +21,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-TOKEN = os.getenv("BOT_TOKEN").strip()
+TOKEN = os.getenv("9165699903:AAGe7nwqjFpwAU9ok8EWTN4cIHkgs_P3tG8").strip()
 DB_PATH = os.getenv("DB_PATH", "all_card.sqlite3")
 ADMIN_IDS = {
     int(x.strip()) for x in os.getenv(
